@@ -1,0 +1,70 @@
+{
+  "run_id": "run-06",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "status": "ok",
+  "chosen_round": 2,
+  "deck": "output/run-06/round_2/four-levels-he.pptx",
+  "slide_count": 22,
+  "skill_file_read_in_full": true,
+  "remaining_problems": [],
+  "last_review_findings": [
+    {
+      "slide_id": "l3-code",
+      "severity": "minor",
+      "problem": "The illustrative `expected_output` includes “AI101 covers messages and tools.”, but the example provides only `find_course`, which returns prerequisites from `catalog.json` (`prerequisites: AI101`) and never returns coverage data. A student could infer that the tool supplies course-coverage information. Change the follow-up to something `find_course` can answer, or mark the coverage sentence explicitly as an arbitrary/illustrative model answer rather than an expected grounded result.",
+      "suggestion": "Use a follow-up about prerequisites, or annotate the coverage line as illustrative model text not derived from the tool."
+    }
+  ],
+  "last_review_was_sent_for_repair": false,
+  "rounds": [
+    {
+      "round": 0,
+      "kind": "first build",
+      "status": "checks_failed",
+      "changes_since_previous_round": [
+        "first build"
+      ],
+      "failed": [
+        "text_fits"
+      ]
+    },
+    {
+      "round": 1,
+      "kind": "repair 1",
+      "status": "ok",
+      "changes_since_previous_round": [
+        "compare: changed source_ids",
+        "summary: changed source_ids"
+      ],
+      "failed": []
+    },
+    {
+      "round": 2,
+      "kind": "repair 2",
+      "status": "ok",
+      "changes_since_previous_round": [
+        "l2-code: changed content.code, notes",
+        "l3-code: changed content.code",
+        "l4-mechanism: changed content.api",
+        "pipeline: changed title"
+      ],
+      "failed": []
+    }
+  ],
+  "usage": {
+    "agent": {
+      "calls": 23,
+      "input": 470875,
+      "cached": 422544,
+      "output": 88726
+    },
+    "evaluator": {
+      "calls": 2,
+      "input": 18347,
+      "cached": 0,
+      "output": 37603
+    }
+  },
+  "estimated_cost_usd": null,
+  "elapsed_s": 554.4
+}

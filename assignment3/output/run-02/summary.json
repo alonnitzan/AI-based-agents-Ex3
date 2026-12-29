@@ -1,0 +1,42 @@
+{
+  "run_id": "run-02",
+  "status": "failed",
+  "chosen_round": null,
+  "deck": null,
+  "slide_count": 0,
+  "skill_file_read_in_full": true,
+  "remaining_problems": [
+    "RateLimitError: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}",
+    "schema: invalid JSON: Extra data: line 506 column 1 (char 21391)"
+  ],
+  "open_reviewer_findings": [],
+  "rounds": [
+    {
+      "round": 0,
+      "kind": "first build",
+      "status": "invalid_spec",
+      "changes_since_previous_round": [
+        "spec could not be parsed"
+      ],
+      "failed": [
+        "schema"
+      ]
+    }
+  ],
+  "usage": {
+    "agent": {
+      "calls": 24,
+      "input": 566381,
+      "cached": 532096,
+      "output": 20441
+    },
+    "evaluator": {
+      "calls": 0,
+      "input": 0,
+      "cached": 0,
+      "output": 0
+    }
+  },
+  "estimated_cost_usd": 0.1576,
+  "elapsed_s": 123.9
+}

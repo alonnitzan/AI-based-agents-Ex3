@@ -1,0 +1,11 @@
+{
+  "advisory_only": true,
+  "findings": [
+    {
+      "slide_id": "l3-code",
+      "severity": "minor",
+      "problem": "The illustrative `expected_output` includes “AI101 covers messages and tools.”, but the example provides only `find_course`, which returns prerequisites from `catalog.json` (`prerequisites: AI101`) and never returns coverage data. A student could infer that the tool supplies course-coverage information. Change the follow-up to something `find_course` can answer, or mark the coverage sentence explicitly as an arbitrary/illustrative model answer rather than an expected grounded result.",
+      "suggestion": "Use a follow-up about prerequisites, or annotate the coverage line as illustrative model text not derived from the tool."
+    }
+  ]
+}

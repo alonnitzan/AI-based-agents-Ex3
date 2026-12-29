@@ -1,0 +1,168 @@
+{
+  "round": 1,
+  "kind": "repair 1",
+  "time_utc": "2026-12-29T14:50:09+00:00",
+  "status": "ok",
+  "path": "output/run-06/round_1/four-levels-he.pptx",
+  "slide_count": 22,
+  "changes_since_previous_round": [
+    "compare: changed source_ids",
+    "summary: changed source_ids"
+  ],
+  "previously_failed": [
+    "text_fits"
+  ],
+  "failed_checks": [],
+  "all_checks": [
+    {
+      "id": "schema",
+      "group": "schema",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "slide_count",
+      "group": "coverage",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "unique_ids",
+      "group": "coverage",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "levels",
+      "group": "coverage",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "level_api",
+      "group": "coverage",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "required_parts",
+      "group": "coverage",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "notes",
+      "group": "integrity",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "sources",
+      "group": "integrity",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "no_placeholders",
+      "group": "integrity",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "code_syntax",
+      "group": "integrity",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "code_dependencies",
+      "group": "integrity",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "output_labels",
+      "group": "examples",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "examples_run",
+      "group": "examples",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "reopens",
+      "group": "file",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "file_slide_count",
+      "group": "file",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "titles_written",
+      "group": "file",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "notes_written",
+      "group": "file",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "content_written",
+      "group": "file",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "in_bounds",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "hebrew_rtl",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "mixed_text_runs",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "code_ltr_mono",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "font_sizes",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "text_fits",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "no_overlap",
+      "group": "layout",
+      "passed": true,
+      "problems": []
+    }
+  ]
+}

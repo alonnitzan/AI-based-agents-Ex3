@@ -1,0 +1,29 @@
+{
+  "advisory_only": true,
+  "findings": [
+    {
+      "slide_id": "l2-code",
+      "severity": "major",
+      "problem": "The code builds the graph with StateGraph(dict) without declaring the course_id and answer state fields, so the example does not match the slide's explanation that state is a TypedDict and the graph channels are undefined.",
+      "suggestion": "Define a TypedDict State with course_id and answer fields, use StateGraph(State), and annotate lookup, route, and reply with State."
+    },
+    {
+      "slide_id": "l3-code",
+      "severity": "major",
+      "problem": "The second question is 'And what does AI101 cover?', which explicitly names the course, so it does not demonstrate that MemorySaver supplies missing context as the explanation and notes claim.",
+      "suggestion": "Change the second question to something like 'And what does it cover?' so the model must use the saved conversation to identify the course, or rewrite the explanation to describe what the example actually shows."
+    },
+    {
+      "slide_id": "l4-mechanism",
+      "severity": "minor",
+      "problem": "The API snippet uses FilesystemBackend(root_dir='workspace') without virtual_mode=True, while the bullet says the backend presents the folder as '/', which depends on virtual_mode being enabled.",
+      "suggestion": "Add virtual_mode=True to the FilesystemBackend constructor in the API snippet so it matches the explanation and the code slide."
+    },
+    {
+      "slide_id": "pipeline",
+      "severity": "minor",
+      "problem": "The title 'מה-brief ועד לקובץ מצגת אחד' uses 'מה' instead of the preposition 'מ', so it reads as 'what brief' rather than 'from brief'.",
+      "suggestion": "Change the title to 'מ-brief ועד לקובץ מצגת אחד' or 'מ־brief ועד לקובץ מצגת אחד'."
+    }
+  ]
+}

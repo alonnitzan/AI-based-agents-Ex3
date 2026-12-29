@@ -1,0 +1,29 @@
+{
+  "advisory_only": true,
+  "findings": [
+    {
+      "slide_id": "summary",
+      "severity": "minor",
+      "problem": "The summary says Level 2 is \"הגרף מריץ שלבים בסדר שקבענו, בלי מודל\" (without a model). The reference notes say a graph does not need a model, not that Level 2 cannot include one; a Level 2 node can call a model while routing remains explicit. The detailed Level 2 slide correctly says \"אפשר להריץ אותו גם בלי מודל\", but the summary overstates this as model-free.",
+      "suggestion": "Change to \"אפשר להריץ בלי מודל\" or \"הניתוב הוא קוד שלנו, גם אם יש מודל בצומת\"."
+    },
+    {
+      "slide_id": "goals",
+      "severity": "minor",
+      "problem": "The goals slide promises \"אותו קורס AI201 ואותה שאלה\" across all levels, but `l2-code` runs AI999, and `l4-code` runs a different file-writing task. The `l4-code` explanation also says \"אותה שאלה\" even though the input is a request to write `/study_guide.md`, not the Level 3 question about prerequisites. This contradicts the deck's stated shared-scenario spine.",
+      "suggestion": "Either qualify that the shared scenario is the same tool/catalog but individual examples may use different inputs, or align the examples and the \"same question\" wording."
+    },
+    {
+      "slide_id": "l4-code",
+      "severity": "minor",
+      "problem": "The slide metadata's `input` is \"Read catalog.json and write a study guide for AI201\", while the code actually sends \"...for AI201 to /study_guide.md\" and the expected output is \"/study_guide.md created\". The displayed input does not match the code or expected output.",
+      "suggestion": "Include \"to /study_guide.md\" in the `input` field so it matches the code and expected output."
+    },
+    {
+      "slide_id": "l2-result",
+      "severity": "minor",
+      "problem": "The result lists \"שמירת מצב בין קריאות\" as something Level 2 saves, but the only Level 2 code uses `g.compile()` with no checkpointer and no `thread_id`. Per the reference notes, persistence requires `compile(checkpointer=...)` and a `thread_id` config; without it, invocations do not carry state. A student could conclude that `compile()` persists state by default.",
+      "suggestion": "Add a note that persistence requires a checkpointer and `thread_id`, or show `compile(checkpointer=...)` in the Level 2 example."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "sources": [
+    {
+      "id": "lab1",
+      "title": "Lab 1: Abstraction levels and building blocks",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/1_lab1.ipynb",
+      "type": "course_lab",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lab2",
+      "title": "Lab 2: LangGraph, the orchestration layer",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/2_lab2.ipynb",
+      "type": "course_lab",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lab3",
+      "title": "Lab 3: create_agent, the agent layer",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/3_lab3.ipynb",
+      "type": "course_lab",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lab4",
+      "title": "Lab 4: Deep Agents, the top layer",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/4_lab4.ipynb",
+      "type": "course_lab",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "slide_kit",
+      "title": "Course slide_kit.py",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/slide_kit.py",
+      "type": "course_code",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "fleet_skill",
+      "title": "Course fleet-slide SKILL.md",
+      "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/sandbox/skills/fleet-slide/SKILL.md",
+      "type": "course_code",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_models",
+      "title": "LangChain: Models",
+      "url": "https://docs.langchain.com/oss/python/langchain/models",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_messages",
+      "title": "LangChain: Messages",
+      "url": "https://docs.langchain.com/oss/python/langchain/messages",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_tools",
+      "title": "LangChain: Tools",
+      "url": "https://docs.langchain.com/oss/python/langchain/tools",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_agents",
+      "title": "LangChain: Agents",
+      "url": "https://docs.langchain.com/oss/python/langchain/agents",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_memory",
+      "title": "LangChain: Short-term memory",
+      "url": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lc_middleware",
+      "title": "LangChain: Middleware",
+      "url": "https://docs.langchain.com/oss/python/langchain/middleware/overview",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "lg_graph",
+      "title": "LangGraph: Graph API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "da_overview",
+      "title": "Deep Agents: Overview",
+      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "da_skills",
+      "title": "Deep Agents: Skills",
+      "url": "https://docs.langchain.com/oss/python/deepagents/skills",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "da_backends",
+      "title": "Deep Agents: Backends",
+      "url": "https://docs.langchain.com/oss/python/deepagents/backends",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    },
+    {
+      "id": "pptx",
+      "title": "python-pptx documentation",
+      "url": "https://python-pptx.readthedocs.io/en/latest/",
+      "type": "official_docs",
+      "date_checked": "2026-12-29"
+    }
+  ]
+}

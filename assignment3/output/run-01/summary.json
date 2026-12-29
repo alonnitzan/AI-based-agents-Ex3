@@ -1,0 +1,30 @@
+{
+  "run_id": "run-01",
+  "status": "failed",
+  "chosen_round": null,
+  "deck": null,
+  "slide_count": 0,
+  "skill_file_read_in_full": true,
+  "remaining_problems": [
+    "no deck was built",
+    "the limit of 40 model calls was reached"
+  ],
+  "open_reviewer_findings": [],
+  "rounds": [],
+  "usage": {
+    "agent": {
+      "calls": 40,
+      "input": 1333567,
+      "cached": 1278464,
+      "output": 34642
+    },
+    "evaluator": {
+      "calls": 0,
+      "input": 0,
+      "cached": 0,
+      "output": 0
+    }
+  },
+  "estimated_cost_usd": 0.2931,
+  "elapsed_s": 207.6
+}

@@ -1,0 +1,7 @@
+{
+  "courses": [
+    {"id": "AI101", "title": "Intro to Agents", "credits": 3, "prerequisites": [], "topics": ["messages", "tools"]},
+    {"id": "AI201", "title": "Agent Workflows", "credits": 4, "prerequisites": ["AI101"], "topics": ["state", "routing"]},
+    {"id": "AI301", "title": "Deep Agents", "credits": 4, "prerequisites": ["AI201"], "topics": ["planning", "skills"]}
+  ]
+}
