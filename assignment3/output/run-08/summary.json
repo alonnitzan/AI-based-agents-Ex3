@@ -1,0 +1,63 @@
+{
+  "run_id": "run-08",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "status": "ok",
+  "chosen_round": 2,
+  "deck": "output/run-08/round_2/four-levels-he.pptx",
+  "slide_count": 22,
+  "skill_file_read_in_full": true,
+  "remaining_problems": [],
+  "review_status": "completed",
+  "last_review_findings": [],
+  "last_review_was_repaired": false,
+  "rounds": [
+    {
+      "round": 0,
+      "kind": "first build",
+      "status": "checks_failed",
+      "changes_since_previous_round": [
+        "first build"
+      ],
+      "failed": [
+        "text_fits"
+      ]
+    },
+    {
+      "round": 1,
+      "kind": "repair 1",
+      "status": "ok",
+      "changes_since_previous_round": [
+        "goals: changed source_ids",
+        "compare: changed source_ids",
+        "summary: changed source_ids"
+      ],
+      "failed": []
+    },
+    {
+      "round": 2,
+      "kind": "repair 2",
+      "status": "ok",
+      "changes_since_previous_round": [
+        "architecture: changed content.nodes",
+        "l3-mechanism: changed notes"
+      ],
+      "failed": []
+    }
+  ],
+  "usage": {
+    "agent": {
+      "calls": 18,
+      "input": 316731,
+      "cached": 293120,
+      "output": 41371
+    },
+    "evaluator": {
+      "calls": 2,
+      "input": 19153,
+      "cached": 0,
+      "output": 65991
+    }
+  },
+  "estimated_cost_usd": null,
+  "elapsed_s": 386.4
+}

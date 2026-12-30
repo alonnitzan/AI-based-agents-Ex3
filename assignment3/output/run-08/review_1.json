@@ -1,0 +1,17 @@
+{
+  "advisory_only": true,
+  "findings": [
+    {
+      "slide_id": "architecture",
+      "severity": "major",
+      "problem": "The level-2 node says `StateGraph: ... בלי מודל`, presenting “without a model” as a property of level 2. The reference notes explicitly say a graph does not need a model, but a node may call a model; “without a model” is an option, not a property of this level. Reword to something like `אפשר לבנות גרף בלי מודל` or remove `בלי מודל`.",
+      "suggestion": "Replace `בלי מודל` with `אפשר גם בלי מודל` or remove it."
+    },
+    {
+      "slide_id": "l3-mechanism",
+      "severity": "minor",
+      "problem": "In the speaker notes: `איזה כלים` is nonstandard Hebrew for plural; should be `אילו כלים` (as in the adjacent `אילו מגבלות`).",
+      "suggestion": "Change `איזה כלים` to `אילו כלים`."
+    }
+  ]
+}

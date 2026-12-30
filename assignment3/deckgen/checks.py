@@ -13,7 +13,7 @@ from pptx.enum.text import PP_ALIGN
 from pptx.util import Emu
 
 from . import config as c
-from .examples import full_chain, needs_model, normalise, run_measured, screen, unused_bindings
+from .examples import full_chain, needs_model, normalise, run_examples, screen, unused_bindings
 from .schema import CodeSlide, DiagramSlide, ExplainSlide, Outline
 
 HEBREW = re.compile(r"[\u0590-\u05FF]")
@@ -116,7 +116,7 @@ def integrity_checks(outline: Outline, sources: dict) -> list[dict]:
 
 
 def example_checks(outline: Outline) -> tuple[list[dict], dict]:
-    """Run the local examples and compare their real output with the slide."""
+    """Run the examples, and compare the real output of the local ones with the slide."""
     slides = [s for s in outline.slides if isinstance(s, CodeSlide)]
     if any(screen(s.content.code) for s in slides):
         return [check("examples_run", "examples", ["not run: fix code_syntax first"])], {}
@@ -133,7 +133,9 @@ def example_checks(outline: Outline) -> tuple[list[dict], dict]:
     if labels:
         return [check("output_labels", "examples", labels),
                 check("examples_run", "examples", ["not run: fix output_labels first"])], {}
-    results = run_measured(outline)
+    results = run_examples(outline)
+    broken = [f"{s.id}: fails before the first model call: {results[s.id]['error']}" for s in slides
+              if s not in measured and not results[s.id]["ok"]]
     problems = []
     for s in measured:
         result = results[s.id]
@@ -141,7 +143,8 @@ def example_checks(outline: Outline) -> tuple[list[dict], dict]:
             problems.append(f"{s.id}: failed to run: {result['error']}")
         elif normalise(result["output"]) != normalise(s.content.expected_output):
             problems.append(f"{s.id}: expected_output differs from the real output, which is {result['output'][:400]!r}")
-    return [check("output_labels", "examples", []), check("examples_run", "examples", problems)], results
+    return [check("output_labels", "examples", []), check("examples_run", "examples", problems),
+            check("model_examples_start", "examples", broken)], results
 
 
 def outline_checks(outline: Outline, sources: dict) -> tuple[list[dict], dict]:

@@ -58,6 +58,7 @@ langchain-openai 1.2.2, deepagents 0.6.8. Prefer these over memory. In brackets:
 - A Skill is a folder with a `SKILL.md` file: YAML `name` and `description`, then instructions. Only
   the name and description are in the prompt at first; the agent reads the full file when relevant
   (progressive disclosure).
+- Each sub-agent is a dict: `{"name": "...", "description": "...", "system_prompt": "..."}`.
 - A sub-agent works in its own clean context and returns a result. Delegate when it helps, not always.
 - The backend does not restrict custom Python tools. A custom tool must check its own paths.
 - Saves: planning, working files, loading instructions, delegation plumbing.

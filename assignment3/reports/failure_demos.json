@@ -1,0 +1,57 @@
+[
+  {
+    "case": "missing-level",
+    "status": "invalid_spec",
+    "detected": [
+      {
+        "id": "slide_count",
+        "group": "coverage",
+        "passed": false,
+        "problems": [
+          "19 slides, expected 20-24"
+        ]
+      },
+      {
+        "id": "levels",
+        "group": "coverage",
+        "passed": false,
+        "problems": [
+          "level 3 is missing"
+        ]
+      }
+    ],
+    "deck_files_created": [],
+    "handling": "No deck was built. The slides of level 3 were restored in the spec.",
+    "status_after_fix": "ok",
+    "slides_after_fix": 22
+  },
+  {
+    "case": "path-outside-folder",
+    "status": "rejected_path",
+    "detected": "output_name must be a bare filename such as deck.pptx, with no folders and no '..'",
+    "deck_files_created": [],
+    "handling": "The path was refused before anything was written. A bare filename was used.",
+    "status_after_fix": "ok",
+    "slides_after_fix": 22
+  },
+  {
+    "case": "layout-violation",
+    "status": "checks_failed",
+    "detected": [
+      {
+        "id": "text_fits",
+        "group": "layout",
+        "passed": false,
+        "problems": [
+          "goals / body|bullets: text needs about 4.17 inches, the box has 3.47; shorten it"
+        ]
+      }
+    ],
+    "deck_files_created": [
+      "deck.pptx"
+    ],
+    "handling": "The deck was marked checks_failed. The text was shortened in the spec, not the font.",
+    "status_after_fix": "ok",
+    "slides_after_fix": 22
+  }
+]

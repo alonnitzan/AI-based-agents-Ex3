@@ -111,10 +111,15 @@ def full() -> dict:
         elif level == "2":
             example = code("2", GRAPH_CODE, '["AI101"]', "measured", ["l1-code"])
         else:
-            source = AGENT_CODE.replace("\n)\nquestion", "\n    checkpointer=memory,\n)\nquestion")
-            if level == "4":
+            source = AGENT_CODE
+            if level == "3":
+                source = "from langgraph.checkpoint.memory import MemorySaver\n" + source
+                source = source.replace("\n)\n", "\n    checkpointer=MemorySaver(),\n)\nconfig = {'configurable': {'thread_id': 'test'}}\n")
+                source = source.replace("messages})", "messages}, config)")
+            else:
                 source = source.replace("langchain.agents", "deepagents").replace("create_agent", "create_deep_agent")
-                source = source.replace("checkpointer=memory,", 'backend=backend,\n    skills=["/skills/"],')
+                source = "from deepagents.backends import FilesystemBackend\n" + source
+                source = source.replace("\n)\n", '\n    backend=FilesystemBackend(root_dir=".", virtual_mode=True),\n    skills=["/skills/"],\n)\n')
             example = code(level, source, "AI201 requires AI101.", "illustrative", ["l1-code"], "What are the prerequisites\nof AI201?")
         levels += [explain(level), example, result(level)]
     goals = {**explain("1"), "id": "goals", "level": "opening"}

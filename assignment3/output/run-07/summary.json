@@ -1,0 +1,33 @@
+{
+  "run_id": "run-07",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "status": "failed",
+  "chosen_round": null,
+  "deck": null,
+  "slide_count": 0,
+  "skill_file_read_in_full": true,
+  "remaining_problems": [
+    "APIConnectionError: Connection error.",
+    "no deck was built"
+  ],
+  "review_status": "not run",
+  "last_review_findings": [],
+  "last_review_was_repaired": false,
+  "rounds": [],
+  "usage": {
+    "agent": {
+      "calls": 5,
+      "input": 46681,
+      "cached": 20917,
+      "output": 25799
+    },
+    "evaluator": {
+      "calls": 0,
+      "input": 0,
+      "cached": 0,
+      "output": 0
+    }
+  },
+  "estimated_cost_usd": null,
+  "elapsed_s": 13248.5
+}

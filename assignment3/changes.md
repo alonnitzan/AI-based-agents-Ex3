@@ -1,6 +1,6 @@
 # Manual changes
 
-No slide was edited by hand. This file lists the changes made between runs to the inputs, the Skill, the builder and the checks.
+No slide was edited by hand. This file lists the changes made between runs to the inputs, the Skill, the builder and the checks, and one correction to the final outline.
 
 | Date | What changed | Why |
 |---|---|---|
@@ -22,5 +22,9 @@ No slide was edited by hand. This file lists the changes made between runs to th
 | 2026-12-29 | New checks: the result of `bind_tools` must be used, and flow labels have no numbers | In run 6, slide 4 ignored that result, and slide 19 showed each number twice |
 | 2026-12-29 | Skill and reviewer prompt: follow-up question that the tool can answer, spelling, and code in `api` lines | Reading of run 6 |
 | 2026-12-29 | Reports now show a failed review and a builder error, and the PPTX has correct file properties | Code review |
+| 2026-12-30 | **Correction to the final outline:** in the code of slide 14, the sub-agent field `prompt` was renamed to `system_prompt`, and the deck was rebuilt with `python -m deckgen.rebuild --update-final` | The code that the agent wrote in run 8 would have stopped with `KeyError: 'system_prompt'`. This is the only difference between `output/run-08/round_2/outline.json` and `final/outline.json` |
+| 2026-12-30 | New check: examples that need a model run up to their first model call. The Skill now lists the sub-agent fields | The error on slide 14 passed all the earlier checks |
+| 2026-12-30 | Builder: a full stop between two English words, and the slash at the start of a path, are placed correctly | On slides 9 and 13 of run 8 they appeared on the wrong side |
+| 2026-12-30 | An example that ran without an error is not run again in the same session, and the time limit is 90 seconds | The new check made repeated builds slow |
 
-Failed runs are kept in `output/`: run-01 reached the model call limit, run-02 stopped when the API account ran out of credit, and run-03 and run-04 found the free model busy.
+Failed runs are kept in `output/`: run-01 reached the model call limit, run-02 stopped when the API account ran out of credit, run-03 and run-04 found the free model busy, and run-07 lost its connection when the computer went to sleep.

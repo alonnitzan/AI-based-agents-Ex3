@@ -43,7 +43,7 @@ IO_MAX_COLS = 36
 INPUT_MAX_LINES, OUTPUT_MAX_LINES = 3, 5
 
 # Generated example code runs in a separate process with these limits
-EXAMPLE_TIMEOUT_S = 40
+EXAMPLE_TIMEOUT_S = 90
 ALLOWED_IMPORTS = {
     "json", "pathlib", "typing", "typing_extensions", "operator", "pydantic", "dotenv",
     "langchain", "langchain_core", "langchain_openai", "langgraph", "deepagents",

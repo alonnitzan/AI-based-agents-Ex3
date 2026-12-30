@@ -37,7 +37,9 @@ LABEL = {
     "4": "רמה 4: מסגרת עבודה לסוכן", "comparison": "השוואה ובחירה",
     "process": "איך נוצרה המצגת", "closing": "סיכום",
 }
-LATIN = re.compile(r"[@_]*[A-Za-z][A-Za-z0-9_@./()\[\]{}=\"'+-]*(?: +[@_]*[A-Za-z][A-Za-z0-9_@./()\[\]{}=\"'+-]*)*")
+WORD = r"[@_]*[A-Za-z][A-Za-z0-9_@./()\[\]{}=\"'+-]*"
+# English words in a row, but not across the end of a sentence. A path may start with a slash.
+LATIN = re.compile(rf"(?:(?<!\S)/)?{WORD}(?:(?<!\.) +{WORD})*")
 PAIRS = {")": "(", "]": "[", "}": "{"}
 
 
@@ -51,7 +53,8 @@ def split_runs(text: str) -> list[tuple[str, bool]]:
     for match in LATIN.finditer(text):
         span = match.group(0)
         # Sentence punctuation, and a bracket opened in the Hebrew part, stay with the Hebrew.
-        while span[-1] in ".-/=+\"'" or (span[-1] in PAIRS and span.count(span[-1]) > span.count(PAIRS[span[-1]])):
+        while span[-1] in ".-=+\"'" or (span[-1] == "/" and span[0] != "/") or (
+                span[-1] in PAIRS and span.count(span[-1]) > span.count(PAIRS[span[-1]])):
             span = span[:-1]
         if match.start() > position:
             parts.append((text[position:match.start()], False))

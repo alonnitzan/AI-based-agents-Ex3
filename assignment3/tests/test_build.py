@@ -34,7 +34,8 @@ def test_every_template_passes(small_deck):
 @pytest.mark.parametrize("text, expected", [
     ("הכלי @tool כאן", ["@tool"]), ("סוף create_agent().", ["create_agent()"]),
     ("לולאה (ReAct) מוכנה", ["ReAct"]), ("קורס AI201", ["AI201"]), ("רק עברית 20-24", []),
-    ("עם Deep Agents, ועוד", ["Deep Agents"]),
+    ("עם Deep Agents, ועוד", ["Deep Agents"]), ("עם thread_id. compile() רגיל", ["thread_id", "compile()"]),
+    ("הקובץ /study_guide.md בתיקייה /skills/ כאן", ["/study_guide.md", "/skills/"]), ("קלט/output", ["output"]),
 ])
 def test_english_gets_its_own_run(text, expected):
     parts = split_runs(text)
